@@ -1,7 +1,5 @@
 # Seating Planner 
 ## Problem Statement
-***
-
 Planning seatings for an event has always been a rather difficult or complicated task, especially weddings. Traditionally the seating is planned by people selecting and trying different combinations. Given there are many objectives when it comes to grouping, such as gender, age, families, single or even if they like each other, this becomes a classic multiobjective grouping problem that is rather hard to list solutions out by hand. 
 ## Target audience
 The target audience should mainly be the engaged couples who are planning their weddings, event planners, or even just people who need to put together an event and have to design an good seating plan based on people attending.  
